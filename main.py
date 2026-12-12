@@ -1,9 +1,9 @@
 import os
 
 REVIEW = (
-    "★★★★☆ He fake-throws nine times a night and laughs; "
-    "I chase air nine times. One star is his. Four are for "
-    "chicken skin dropped 'by accident' under the table."
+    "★★★★☆ He does my voice in baby talk. "
+    "I have never thought 'ooh, sockies!' Docked one star; "
+    "four for the yoghurt pot he surrenders at 7:40."
 )
 
 
